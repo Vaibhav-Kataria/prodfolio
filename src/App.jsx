@@ -1,0 +1,6 @@
+import React,{useEffect,useState} from 'react';
+import {MotionConfig} from 'framer-motion';
+import data from './data/portfolio.json';
+import Navbar from './components/Navbar';import Hero from './components/Hero';import ShowcaseSection from './components/ShowcaseSection';import ContactForm from './components/ContactForm';
+const sections=[{id:'home',title:'Home'},{id:'teardowns',title:'Product Teardowns'},{id:'projects',title:'Personal Projects'},{id:'other',title:'Other Things I Do'},{id:'contact',title:'Reach Out'}];
+export default function App(){const [active,setActive]=useState('home');useEffect(()=>{document.title=`${data.name} | Product Portfolio`;const observer=new IntersectionObserver(entries=>{for(const e of entries)if(e.isIntersecting)setActive(e.target.id)},{rootMargin:'-35% 0px -35% 0px'});sections.forEach(s=>{const el=document.getElementById(s.id);if(el)observer.observe(el)});return()=>observer.disconnect()},[]);return <MotionConfig reducedMotion="user"><Navbar name={data.name} sections={sections} active={active}/><main><Hero data={data}/>{sections.slice(1,4).map((s,i)=><ShowcaseSection key={s.id} {...s} number={'0'+(i+1)} items={data.sections[s.id]}/>)}<ContactForm contact={data.contact}/></main></MotionConfig>}
