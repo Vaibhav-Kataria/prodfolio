@@ -6,7 +6,7 @@
     {
       "label": "LinkedIn",
       "url": "https://linkedin.com/in/vaibhavkataria",
-      "icon": "Linkedin"
+      "icon": "LinkedIn"
     },
     {
       "label": "TopMate",
@@ -17,6 +17,11 @@
       "label": "GitHub",
       "url": "https://github.com/Vaibhav-Kataria",
       "icon": "Github"
+    },
+    {
+      "label": "Medium",
+      "url": "https://medium.com/@vaibhavk4999",
+      "icon": "Medium"
     },
     {
       "label": "Resume",
