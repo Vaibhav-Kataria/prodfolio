@@ -1,0 +1,2 @@
+import React from 'react';
+export default function Navbar({name,sections,active}){return <><header className="nav"><a href="#home" className="font-bold tracking-tight">{name}<span className="text-indigo-600">.</span></a><a className="nav-contact" href="#contact">Let's talk ↗</a></header><nav className="dots" aria-label="Page sections">{sections.map(s=><a key={s.id} href={'#'+s.id} aria-label={s.title} aria-current={active===s.id?'location':undefined} className={active===s.id?'active':''}><span>{s.title}</span></a>)}</nav></>}
