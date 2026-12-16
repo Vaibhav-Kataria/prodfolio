@@ -1,0 +1,159 @@
+{
+  "name": "Alex Morgan",
+  "intro": "I turn complex problems into simple, useful products.\nCurious by default. Collaborative by design.",
+  "photo": "/images/portrait.png",
+  "links": [
+    {
+      "label": "LinkedIn",
+      "url": "https://linkedin.com/",
+      "icon": "Linkedin"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/",
+      "icon": "Github"
+    },
+    {
+      "label": "Resume",
+      "url": "",
+      "icon": "FileText"
+    },
+    {
+      "label": "X",
+      "url": "",
+      "icon": "Twitter"
+    }
+  ],
+  "contact": {
+    "email": "hello@example.com",
+    "web3formsKey": ""
+  },
+  "sections": {
+    "teardowns": [
+      {
+        "date": "2026-11-12",
+        "tag": "",
+        "title": "Notion: the blank canvas",
+        "description": "How flexible onboarding turns ambiguity into momentum.",
+        "image": "/images/teardowns-1.png",
+        "detailUrl": "https://example.com/teardowns/1"
+      },
+      {
+        "date": "2026-10-12",
+        "tag": "Most Visited",
+        "title": "Duolingo: habit loops",
+        "description": "A closer look at motivation and streak mechanics.",
+        "image": "/images/teardowns-2.png",
+        "detailUrl": "https://example.com/teardowns/2"
+      },
+      {
+        "date": "2026-09-12",
+        "tag": "Hot",
+        "title": "Linear: speed as strategy",
+        "description": "Why interaction design can become a product moat.",
+        "image": "/images/teardowns-3.png",
+        "detailUrl": "https://example.com/teardowns/3"
+      },
+      {
+        "date": "2026-08-12",
+        "tag": "",
+        "title": "Spotify: discovery",
+        "description": "Exploring the feedback loops behind personalized listening.",
+        "image": "/images/teardowns-4.png",
+        "detailUrl": "https://example.com/teardowns/4"
+      },
+      {
+        "date": "2026-07-12",
+        "tag": "",
+        "title": "Airbnb: trust by design",
+        "description": "How marketplace signals reduce decision anxiety.",
+        "image": "/images/teardowns-5.png",
+        "detailUrl": "https://example.com/teardowns/5"
+      }
+    ],
+    "projects": [
+      {
+        "date": "2026-11-12",
+        "tag": "",
+        "title": "Signalboard",
+        "description": "A lightweight concept for turning customer feedback into decisions.",
+        "image": "/images/projects-1.png",
+        "detailUrl": "https://example.com/projects/1"
+      },
+      {
+        "date": "2026-10-12",
+        "tag": "Most Visited",
+        "title": "Pocket Research",
+        "description": "A prototype for organizing interview insights.",
+        "image": "/images/projects-2.png",
+        "detailUrl": "https://example.com/projects/2"
+      },
+      {
+        "date": "2026-09-12",
+        "tag": "Hot",
+        "title": "Launch Notes",
+        "description": "An experiment in clearer release communication.",
+        "image": "/images/projects-3.png",
+        "detailUrl": "https://example.com/projects/3"
+      },
+      {
+        "date": "2026-08-12",
+        "tag": "",
+        "title": "Focus Map",
+        "description": "A visual prioritization tool for small teams.",
+        "image": "/images/projects-4.png",
+        "detailUrl": "https://example.com/projects/4"
+      },
+      {
+        "date": "2026-07-12",
+        "tag": "",
+        "title": "Metric Garden",
+        "description": "A dashboard concept for healthier product metrics.",
+        "image": "/images/projects-5.png",
+        "detailUrl": "https://example.com/projects/5"
+      }
+    ],
+    "other": [
+      {
+        "date": "2026-11-12",
+        "tag": "",
+        "title": "Building with curiosity",
+        "description": "A talk concept about asking better product questions.",
+        "image": "/images/other-1.png",
+        "detailUrl": "https://example.com/other/1"
+      },
+      {
+        "date": "2026-10-12",
+        "tag": "Most Visited",
+        "title": "The weekly product note",
+        "description": "Short essays on discovery and craft.",
+        "image": "/images/other-2.png",
+        "detailUrl": "https://example.com/other/2"
+      },
+      {
+        "date": "2026-09-12",
+        "tag": "Hot",
+        "title": "Designing for momentum",
+        "description": "A video essay concept on reducing friction.",
+        "image": "/images/other-3.png",
+        "detailUrl": "https://example.com/other/3"
+      },
+      {
+        "date": "2026-08-12",
+        "tag": "",
+        "title": "Better roadmap conversations",
+        "description": "A workshop outline for cross-functional teams.",
+        "image": "/images/other-4.png",
+        "detailUrl": "https://example.com/other/4"
+      },
+      {
+        "date": "2026-07-12",
+        "tag": "",
+        "title": "Small bets, big learning",
+        "description": "Notes on running low-cost experiments.",
+        "image": "/images/other-5.png",
+        "detailUrl": "https://example.com/other/5"
+      }
+    ]
+  }
+}
